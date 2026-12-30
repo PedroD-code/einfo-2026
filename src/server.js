@@ -3,7 +3,7 @@ const express = require("express")
 const app = express()
 
 app.get("/einfo", (req,res)=> {
-    res.send("Hello, World!")
+    res.send("Hello, World")
 })
 
 port = 3333

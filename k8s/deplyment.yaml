@@ -1,0 +1,7 @@
+spec:
+  
+  template: 
+    metadata:
+      app: projeto-einfo
+      
+  spec:
